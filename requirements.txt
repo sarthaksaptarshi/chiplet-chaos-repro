@@ -1,0 +1,5 @@
+# Pinned for reproducibility. Exact minor versions recorded per run in metadata.json.
+numpy==1.26.4
+matplotlib==3.8.4
+PyYAML==6.0.1
+pytest==8.2.0

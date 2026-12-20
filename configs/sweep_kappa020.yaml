@@ -1,0 +1,14 @@
+# Example variant: stronger thermal coupling. Run with
+#   python src/run_experiment.py --config configs/sweep_kappa020.yaml --tag kappa020
+steps: 200
+inj: 40
+alpha: 0.80
+beta: 1.50
+gamma: 1.00
+kappa: 0.20
+overhead: 0.02
+total_units: 20
+workloads:
+  W1: [0.80, 0.20]
+  W2: [0.20, 0.80]
+  W3: [0.50, 0.50]

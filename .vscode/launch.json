@@ -1,0 +1,23 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run experiment (default config)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/src/run_experiment.py",
+      "args": ["--config", "configs/default.yaml"],
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "Reproducibility: repeat x5",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/src/aggregate.py",
+      "args": ["repeat", "--config", "configs/default.yaml", "--repeats", "5"],
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}

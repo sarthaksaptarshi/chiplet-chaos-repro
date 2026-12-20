@@ -1,0 +1,15 @@
+# Canonical parameters for the chiplet chaos-engineering experiment.
+# These reproduce the numbers reported in the IEEE DevIC 2027 paper.
+# Every field maps 1:1 to src/simulator.py::Config.
+steps: 200          # simulation horizon (steps)
+inj: 40             # fault onset step; measurement window is [inj, steps)
+alpha: 0.80         # throughput tolerance (steady-state hypothesis)
+beta: 1.50          # latency tolerance
+gamma: 1.00         # correctness tolerance
+kappa: 0.15         # thermal-coupling weight (anchored to 2.5D/3D ranges)
+overhead: 0.02      # proposed-workflow fault-free telemetry overhead
+total_units: 20     # 6 dies + 8 NoC links + 6 PDN rails (FCR denominator)
+workloads:          # (compute_weight, bandwidth_weight) Cobb-Douglas exponents
+  W1: [0.80, 0.20]  # compute-bound
+  W2: [0.20, 0.80]  # bandwidth-bound
+  W3: [0.50, 0.50]  # balanced (headline)

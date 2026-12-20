@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite the paper."
+title: "Chaos Engineering and Fault Injection for System-Level Reliability of Heterogeneous and Chiplet-Based Architectures — reproducibility package"
+authors:
+  - family-names: Bandopadhyay
+    given-names: Sarthak Saptarshi
+    affiliation: Independent Researcher
+license: MIT
+version: 1.0.0
+date-released: "2027-05-20"
+keywords:
+  - chiplet architectures
+  - fault injection
+  - system-level reliability
+  - chaos engineering
+  - reproducibility
